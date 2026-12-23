@@ -1,0 +1,87 @@
+<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="164759" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Education Planner Info View" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="See where children waiting for a school live, which schools have room, and who travels too far. Tabs for elementary, high school, college, university and overqualified workers." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<LongDescription>
+The game tells you how many students your schools have. This mod shows you **where** the children who need a school live, **which** schools still have room, and **who** is about to miss out.
+
+## Elementary: children without a school place
+Homes are colored by how many children there are waiting for an elementary school place: the more children, the stronger the color. A child can start elementary school when they're old enough, but if they turn teen before they get a place, they can never go back. Those are the children this mode is about.
+- **Children without a school place**: homes with children waiting. Newly arrived children are hidden for the first month by default, so you see real waiting, not normal churn.
+- **All school-age children**: every home with school-age children, to see where demand is.
+- **Far from elementary school**: homes whose children lose well-being because no elementary school is close enough (the "Walking distance to Elementary School" line in the home's happiness panel). Less happy children also graduate more slowly.
+- **Elementary schools**: colored from empty to full.
+
+## Planning ahead
+The panel shows what happens in the **next 5 months**: how many children will reach school age, how many students will turn teen and leave, and an estimate of the free seats then. Build the school before the queue shows up.
+
+## High school, college and university
+One tab per level, lighter on detail:
+- Homes colored by residents who **could go to that level but don't**.
+- Schools colored by how full they are, with the average dropout rate.
+- How many residents study **outside the city**, through outside connections, even when you have free seats nearby. Yes, CS2 does that.
+- **Homeless teens** who finished elementary school but can't get a high school place: the game only looks for a school for families with a home.
+
+## By district
+Pick one or more districts under the tabs, and everything follows: the numbers on every tab and the colors on the map. The list also shows, district by district, how many people are eligible for elementary school, high school, college and university.
+
+## Workers: overqualified
+Homes colored by residents working in a job below their education, and workplaces colored by how much of their staff is overqualified. The panel splits it by education level. Your highly educated cim parking cars will show up here.
+
+## School trip lines
+Click a school to draw lines to its students' homes, colored by how long the trip takes. Click a home to see which schools its children go to. On the Workers tab, lines link overqualified workers to their workplaces. Optionally keep the game's building panel closed while the view is open, so it doesn't cover the map; click the building again to open it after all.
+
+## Hover readout
+Hover a school for students and seats, free seats, seats freeing up soon, dropout rate, average trip time and district limits. Hover a home for its children or students and how long they've waited. No clicking needed.
+
+## Good to know
+A school with low efficiency offers fewer seats than its building panel says: at 57% efficiency, a 400-seat school takes about 228 students. The tooltip shows the real number.
+
+## Options
+How strong the colors get, **hide children waiting under N months**, **hide homes with fewer than N people** so a big city shows only the clusters, which mode the view opens in, an optional keyboard shortcut, an optional top-left button, and a switch for the panel's tooltips. A built-in guide explains every color.
+
+## Built on the game's own data
+Ages, school places, graduation, dropout rates and trip times come straight from the game's own data and rules. The mod explains what the game does; it doesn't change it. Colors are worked out in the background, and nothing is written into your saves, so you can add or remove the mod at any time.
+
+Part of a set with **Unemployment Info View** and **Employers Info View**; the three share their own row in the info view menu.
+
+Made with passion by martin4444. Feedback and ideas are welcome! Enjoy!
+This mod was created with the assistance of AI.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="Properties/Screenshots/01_elementary_lines.jpg" />
+	<Screenshot Value="Properties/Screenshots/02_elementary_home.jpg" />
+	<Screenshot Value="Properties/Screenshots/03b_high_school_home.jpg" />
+	<Screenshot Value="Properties/Screenshots/04_university.jpg" />
+	<Screenshot Value="Properties/Screenshots/05_workers.jpg" />
+	<Screenshot Value="Properties/Screenshots/06_student_loans.png" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/education-planner-info-view-whos-in-school-whos-waiting-and-where.1946985/" />	
+	<!--Version of the mod-->
+	<ModVersion Value="1.3.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+- New: districts (thanks Fampa for the suggestion!). A District bar under the tabs lets you pick one or more districts. The numbers on every tab and the map colors then cover only the homes, schools and workplaces inside them.
+- The district list also shows how many people in each district are eligible for elementary school, high school, college and university. Click a column title to sort.
+- New option: Show panel tooltips. Turn it off to stop the explanations from popping up over the panel and the map legend. On by default.
+	</ChangeLog>
+	<!--External link, can be set multiple times-->
+	<ExternalLink Type="kofi" Url="https://ko-fi.com/martin44448888" />
+	<ExternalLink Type="github" Url="https://github.com/martin44448888/EducationPlannerInfoView" />
+	<!--Supported values Public, Private, Unlisted-->
+	<AccessLevel Value="Public" />
+</Publish>
